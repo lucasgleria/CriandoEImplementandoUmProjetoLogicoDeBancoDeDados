@@ -74,3 +74,7 @@ Qual a quantidade dispnível em estoque? <br>
 
 * Todo o script em [queries.sql](https://github.com/lucasgleria/CriandoEImplementandoUmProjetoLogicoDeBancoDeDados/blob/main/desafio-sql/queries.sql) é desenvolvido com o comando nativo 'select', fazendo todas as buscas nos schemas conforme suas propriedades, seguindo as instruções da orientadora
     * Fiz modificações e melhorias no script por minha conta.
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
